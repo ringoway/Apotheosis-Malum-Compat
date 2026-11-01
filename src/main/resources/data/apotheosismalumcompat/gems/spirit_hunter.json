@@ -1,0 +1,30 @@
+{
+  "type": "apotheosis:gem",
+  "unique": true,
+  "weights": {
+    "quality": 0.1,
+    "weight": 100
+  },
+  "bonuses": [
+    {
+      "type": "apotheosismalumcompat:spirit_hunter",
+      "gem_class": {
+        "key": "light_weapon",
+        "types": [
+          "apotheosis:melee_weapon"
+        ]
+      },
+      "desc": "gem.apotheosismalumcompat:overworld/spirit_hunter.bonus",
+      "attribute": "malum:spirit_spoils",
+      "operation": "add_value",
+      "values": {
+        "cracked": 1,
+        "chipped": 2,
+        "flawed": 3,
+        "normal": 4,
+        "flawless": 5,
+        "perfect": 6
+      }
+    }
+  ]
+}

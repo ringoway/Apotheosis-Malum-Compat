@@ -1,0 +1,15 @@
+{
+  "itemGroup.apotheosismalumcompat": "Example Mod Tab",
+
+  "apotheosismalumcompat.configuration.title": "Apotheosis Malum Compat Configs",
+  "apotheosismalumcompat.configuration.section.apotheosismalumcompat.common.toml": "Apotheosis Malum Compat Configs",
+  "apotheosismalumcompat.configuration.section.apotheosismalumcompat.common.toml.title": "Apotheosis Malum Compat Configs",
+  "apotheosismalumcompat.configuration.items": "Item List",
+  "apotheosismalumcompat.configuration.logDirtBlock": "Log Dirt Block",
+  "apotheosismalumcompat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "apotheosismalumcompat.configuration.magicNumber": "Magic Number",
+
+
+  "item.apotheosis.gem.apotheosismalumcompat:spirit_hunter": "Spirit Hunter",
+  "gem.apotheosismalumcompat:overworld/spirit_hunter.bonus": "Strikes expose the enemy's soul, releasing spirits upon death."
+}
